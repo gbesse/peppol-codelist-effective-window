@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Distinguer publication et début d’application d’un jeu de règles', 'en': 'Distinguish publication from a ruleset effective date', 'es': 'Distinguir publicación de entrada en vigor de un conjunto de reglas'}

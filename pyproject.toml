@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peppol-codelist-effective-window"
+version = "0.1.0a1"
+description = "FR: Distinguer publication et début d’application d’un jeu de règles | EN: Distinguish publication from a ruleset effective date | ES: Distinguir publicación de entrada en vigor de un conjunto de reglas"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+peppol-codelist-effective-window = "peppol_codelist_effective_window.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["peppol_codelist_effective_window*"]
